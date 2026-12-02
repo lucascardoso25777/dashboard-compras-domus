@@ -42,7 +42,7 @@ Um dashboard que roda direto no navegador, sem servidor e sem internet, reunindo
 
 ## Como usar
 
-**Online:** acesse https://SEU-USUARIO.github.io/dashboard-compras-domus/
+**Online:** acesse https://lucascardoso25777.github.io/dashboard-compras-domus/
 
 **Offline:**
 1. Baixe o arquivo `index.html`.
